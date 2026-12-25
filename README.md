@@ -62,7 +62,7 @@ The interactive dashboard provides:
 - Internet service analysis
 - Tenure group analysis
 - Interactive customer segment filters
-
+![Customer Churn Dashboard](dashboard.png)
 ## Project Structure
 
 ```text
