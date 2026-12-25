@@ -1,0 +1,91 @@
+# CUSTOMER CHURN & RETENTION ANALYSIS
+## Business Insights Report
+
+### 1. Project Overview
+This project analyzes customer churn behaviour using the IBM Telco Customer Churn dataset. The objective is to identify customer segments associated with higher churn and provide actionable recommendations to improve customer retention.
+
+### 2. Overall Customer Churn
+- Total Customers: 7,043
+- Churned Customers: 1,869
+- Active Customers: 5,174
+- Overall Churn Rate: 26.54%
+
+**Insight:** Approximately one in four customers has left the company, highlighting an important customer retention challenge.
+
+### 3. Contract Analysis
+| Contract Type | Churn Rate |
+|---|---:|
+| Month-to-month | 42.71% |
+| One year | 11.27% |
+| Two year | 2.83% |
+
+**Insight:** Month-to-month customers have substantially higher churn rates than customers with longer-term contracts.
+
+**Recommendation:** Explore loyalty benefits and incentives for customers considering longer-term contracts.
+
+### 4. Payment Method Analysis
+| Payment Method | Churn Rate |
+|---|---:|
+| Electronic check | 45.29% |
+| Mailed check | 19.11% |
+| Bank transfer (automatic) | 16.71% |
+| Credit card (automatic) | 15.24% |
+
+**Insight:** Electronic-check customers have the highest observed churn rate.
+
+**Recommendation:** Investigate payment experience and encourage convenient automatic payment options.
+
+### 5. Internet Service Analysis
+| Internet Service | Churn Rate |
+|---|---:|
+| Fiber optic | 41.89% |
+| DSL | 18.96% |
+| No internet service | 7.40% |
+
+**Insight:** Fiber-optic customers show a higher churn rate than DSL customers.
+
+**Recommendation:** Investigate service quality, pricing, and customer satisfaction among fiber-optic customers.
+
+### 6. Customer Support Analysis
+| Tech Support | Churn Rate |
+|---|---:|
+| No | 41.64% |
+| Yes | 15.17% |
+| No internet service | 7.40% |
+
+**Insight:** Customers without tech support have a considerably higher churn rate.
+
+**Recommendation:** Consider proactive customer support and targeted assistance programmes.
+
+### 7. Monthly Charges Analysis
+- Average monthly charges among churned customers: approximately $74.44.
+- Average monthly charges among retained customers: approximately $61.27.
+
+**Insight:** Customers who churned had higher average monthly charges in this dataset.
+
+**Recommendation:** Review pricing, perceived value, and service satisfaction among higher-charge customers.
+
+### 8. Senior Citizen Analysis
+- Senior citizens: 41.68% churn rate.
+- Non-senior citizens: 23.61% churn rate.
+
+**Insight:** Senior citizens show a higher observed churn rate.
+
+**Recommendation:** Investigate whether additional support or more suitable service plans could improve retention.
+
+### 9. Key Business Recommendations
+1. Develop retention strategies for month-to-month customers.
+2. Investigate the reasons behind high electronic-check churn.
+3. Review fiber-optic service satisfaction and pricing.
+4. Improve customer support accessibility.
+5. Review pricing and value perception among high-charge customers.
+6. Develop targeted retention initiatives for higher-risk customer segments.
+
+### 10. Conclusion
+The analysis identifies several customer segments associated with higher churn, particularly month-to-month contract customers, electronic-check users, and fiber-optic customers.
+
+
+---
+Project: Customer Churn & Retention Analysis
+Tools: Python, Pandas, MySQL, Power BI
+Dataset: IBM Telco Customer Churn

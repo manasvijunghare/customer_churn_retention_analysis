@@ -1,0 +1,45 @@
+
+CUSTOMER CHURN AND RETENTION ANALYSIS
+EXPLORATORY DATA ANALYSIS REPORT
+
+1. CONTRACT TYPE
+Month-to-month customers have the highest churn rate: 42.71%.
+Two-year contract customers have the lowest churn rate: 2.83%.
+
+2. PAYMENT METHOD
+Electronic check customers have the highest churn rate: 45.29%.
+
+3. INTERNET SERVICE
+Fiber optic customers have a churn rate of 41.89%.
+
+4. SENIOR CITIZENS
+Senior citizens have a churn rate of 41.68%.
+Non-senior citizens have a churn rate of 23.61%.
+
+5. GENDER
+Female churn rate: 26.92%.
+Male churn rate: 26.16%.
+The difference is small.
+
+6. ONLINE SECURITY
+Customers without online security have a churn rate of 41.77%.
+Customers with online security have a churn rate of 14.61%.
+
+7. TECH SUPPORT
+Customers without tech support have a churn rate of 41.64%.
+Customers with tech support have a churn rate of 15.17%.
+
+8. MONTHLY CHARGES
+Churned customers pay $74.44 per month on average.
+Customers who stayed pay $61.27 per month on average.
+
+9. TOTAL CHARGES
+Customers who stayed have higher average total charges,
+likely reflecting longer customer tenure.
+
+CONCLUSION
+Contract type, payment method, internet service,
+support services, and monthly charges are important
+factors to investigate when developing retention strategies.
+
+These findings show associations, not proven causes.
